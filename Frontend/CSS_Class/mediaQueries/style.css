@@ -1,0 +1,17 @@
+.box{
+    height: 100px;
+    width: 100%;
+    background-color: green;
+    border:2px solid yellow;
+
+}
+@media (max-width:400px){
+    .box{
+        background-color: red;
+    }
+}
+@media (orientation: landscape){
+    .box{
+        background-color: black;
+    }
+}

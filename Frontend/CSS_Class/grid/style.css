@@ -1,0 +1,23 @@
+.container{
+    width: 600px;
+    height: 300px;
+    background-color: yellow;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5,1fr);
+    grid-gap: 10px;
+    
+.one{
+grid-column: 1/6;
+ 
+}
+}
+h1{
+  text-align: center;
+}
+.item{
+    /* width: 100px;
+    height: 100px; */
+    background-color: aqua;
+    border: 2px solid black;
+}

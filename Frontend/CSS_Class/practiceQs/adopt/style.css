@@ -1,0 +1,39 @@
+h2{
+    color: orange;
+}
+span{
+    color: goldenrod;
+}
+
+#pets{
+    display: flex;
+  justify-content: space-evenly;
+    
+}
+.card{
+    width: 400px;
+    border: 3px solid black;
+    border-radius: 25px;
+    margin: 10px;
+    padding: 10px;
+  
+}
+h4{
+    text-align: right;
+    color: #3c787e;
+}
+ img{
+    width: 100%;
+    border-radius: 25px;
+
+}
+
+@media(max-width:420px){
+    #pets{
+        flex-wrap: wrap;
+       
+    }
+    .card{
+        margin-top: 10px;
+    }
+}

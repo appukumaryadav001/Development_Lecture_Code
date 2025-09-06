@@ -1,0 +1,11 @@
+div{
+    height: 600px;
+    width: 400px;
+    background-color: chartreuse;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin: 0 auto;
+    background-image: url("image.webp");
+  background-size: auto;
+ 
+}
